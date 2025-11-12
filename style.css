@@ -1,0 +1,53 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+}
+body{
+    background: url("./assets/Gemini_Generated_Image_9u69fm9u69fm9u69.png");
+}
+h1{
+    padding-top: 20px;
+    color: #d0ff00;
+    font-size: 3.6rem;
+}
+#info {
+    margin: 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+.card{
+    font-size: 1.2rem;
+    color: #d0ff00;
+    padding: 35px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.1);     
+    backdrop-filter: blur(10px);
+   
+    border: 1px solid rgba(255, 255, 255, 0.3); /* light border */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);  /* soft shadow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 200;
+}
+
+.card img{
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.card a{
+    margin: 10px 0px;
+    font-size: 1.6rem;
+    color: gold;
+    text-decoration: none;
+}
